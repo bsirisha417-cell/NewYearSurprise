@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Year Surprise for Nana</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="card">
+
+    <div class="heart">💖</div>
+
+    <section id="welcomePage">
+      <h1>Hello Dear Nana 💕</h1>
+      <p>I have a little New Year surprise for you!</p>
+      <button id="start">Let's Play 🎮</button>
+    </section>
+
+    <section id="quiz" hidden>
+      <p id="progress"></p>
+      <h2 id="question"></h2>
+      <div id="options"></div>
+      <p id="reaction" aria-live="polite"></p>
+      <button id="next" hidden>Next 💕</button>
+    </section>
+
+    <section id="surprise" hidden>
+  <h2>A Surprise for Nana</h2>
+  <p>Tap the gift to open it! 💕</p>
+
+  <button id="giftBox" aria-label="Open your gift">🎁</button>
+
+  <div id="giftMessage" hidden>
+    <h2>💌 Dear Nana</h2>
+    <p id="finalMessage"></p>
+  </div>
+</section>
+
+<div id="effects" aria-hidden="true"></div>s
+<script src="script.js"></script>
+</body>
+</html>
